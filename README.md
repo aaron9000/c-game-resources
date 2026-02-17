@@ -69,6 +69,7 @@ A collection of helpful resources for writing games in C and OpenGL.
  - [RenderDoc](https://renderdoc.org/)
  - [BlockBench](https://www.blockbench.net/)
  - [Texture tiler](https://www.imgonline.com.ua/eng/make-seamless-texture.php)
+ - [SDF maker](https://jobtalle.com/SDFMaker/)
 
 #### 🎨 Assets
 - [Game-Icons.net](https://game-icons.net/)
