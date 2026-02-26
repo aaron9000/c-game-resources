@@ -39,6 +39,7 @@ A collection of helpful resources for writing games in C and OpenGL.
  - [Pekka Väänänen](https://30fps.net/)
  - [Sean Barrett](https://nothings.org/)
  - [Frost Kiwi](https://blog.frost.kiwi/)
+ - [Gaffer on Games](https://gafferongames.com/)
  
 #### 📦 Libs
  - [Strings (sds)](https://github.com/antirez/sds)
