@@ -2,6 +2,14 @@
 
 A collection of helpful resources for writing games in C and OpenGL.
 
+#### Contents
+ - [💻 Dev Environment](#-dev-environment)
+ - [📖 Reference](#-reference)
+ - [✍️ Blogs & Articles](#-blogs--articles)
+ - [📦 Libs](#-libs)
+ - [🔨 Tools](#-tools)
+ - [🎨 Assets](#-assets)
+
 #### 💻 Dev Environment
  - [GLFW](https://github.com/glfw/glfw)
  - [MinGW runtime environment](https://www.mingw-w64.org/)
