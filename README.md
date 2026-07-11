@@ -40,7 +40,7 @@ A collection of helpful resources for writing games in C and OpenGL.
  - [Sean Barrett](https://nothings.org/)
  - [Frost Kiwi](https://blog.frost.kiwi/)
  - [Gaffer on Games](https://gafferongames.com/)
- 
+
 #### 📦 Libs
  - [Strings (sds)](https://github.com/antirez/sds)
  - [Data structures (c-algorithms)](https://github.com/fragglet/c-algorithms)
@@ -63,7 +63,7 @@ A collection of helpful resources for writing games in C and OpenGL.
 #### 🔨 Tools
  - [Height map to normal map](https://cpetry.github.io/NormalMap-Online/)
  - [Panorama to cube map](https://jaxry.github.io/panorama-to-cubemap/)
- - [Perlin noise generator](http://kitfox.com/projects/perlinNoiseMaker/)
+ - [Perlin noise generator](https://kitfox.com/projects/perlinNoiseMaker/)
  - [Shadertoy](https://www.shadertoy.com/)
  - [Height maps of planet earth](https://tangrams.github.io/heightmapper/)
  - [3D rotation converter](https://www.andre-gaschler.com/rotationconverter/)
@@ -73,12 +73,12 @@ A collection of helpful resources for writing games in C and OpenGL.
  - [SDF maker](https://jobtalle.com/SDFMaker/)
 
 #### 🎨 Assets
-- [Game-Icons.net](https://game-icons.net/)
-- [ShareTextures.com](https://www.sharetextures.com/)
-- [PolyHaven](https://polyhaven.com/)
-- [Cubemaps](https://www.humus.name/index.php?page=Textures)
-- [ambientCG](https://ambientcg.com/)
-- [poly.pizza](https://poly.pizza/)
+ - [Game-Icons.net](https://game-icons.net/)
+ - [ShareTextures.com](https://www.sharetextures.com/)
+ - [PolyHaven](https://polyhaven.com/)
+ - [Cubemaps](https://www.humus.name/index.php?page=Textures)
+ - [ambientCG](https://ambientcg.com/)
+ - [poly.pizza](https://poly.pizza/)
 ***
 
 These resources were a valuable reference while developing my game [Impaler](https://store.steampowered.com/app/1573090/Impaler/). A sincere thank you to the people who make their code and wisdom available to others.
