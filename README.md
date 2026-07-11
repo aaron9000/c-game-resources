@@ -5,7 +5,7 @@ A collection of helpful resources for writing games in C and OpenGL.
 #### Contents
  - [💻 Dev Environment](#-dev-environment)
  - [📖 Reference](#-reference)
- - [✍️ Blogs & Articles](#-blogs--articles)
+ - [📝 Blogs & Articles](#-blogs--articles)
  - [📦 Libs](#-libs)
  - [🔨 Tools](#-tools)
  - [🎨 Assets](#-assets)
@@ -37,7 +37,7 @@ A collection of helpful resources for writing games in C and OpenGL.
  - [3D Game Shaders for Beginners](https://github.com/lettier/3d-game-shaders-for-beginners)
  - [Blue Noise](https://momentsingraphics.de/BlueNoise.html)
 
-#### ✍️ Blogs & Articles
+#### 📝 Blogs & Articles
  - [Inigo Quilez](https://iquilezles.org/articles/)
  - [Red Blob Games](https://www.redblobgames.com/)
  - [Ben Golus](https://bgolus.medium.com/)
