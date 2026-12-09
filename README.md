@@ -87,6 +87,7 @@ A collection of helpful resources for writing games in C and OpenGL.
  - [Cubemaps](https://www.humus.name/index.php?page=Textures)
  - [ambientCG](https://ambientcg.com/)
  - [poly.pizza](https://poly.pizza/)
+ - [Mint Free 3D Models](https://mint.gg/free-3d-models) (8,500+ CC0 GLB models)
 ***
 
 These resources were a valuable reference while developing my game [Impaler](https://store.steampowered.com/app/1573090/Impaler/). A sincere thank you to the people who make their code and wisdom available to others.
